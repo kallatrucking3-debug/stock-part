@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center centered 48x48 box scaled and offset properly -->
+    <group android:translateX="22" android:translateY="22">
+        <!-- 3D Open Isometric Warehouse Box Vector Logo -->
+        <!-- Left flap side shadow -->
+        <path
+            android:fillColor="#E6F4EA"
+            android:pathData="M32,10 L10,21 L10,43 L32,54 L32,10 Z" />
+        <!-- Right flap side -->
+        <path
+            android:fillColor="#A7F3D0"
+            android:pathData="M32,10 L54,21 L54,43 L32,54 L32,10 Z" />
+        <!-- Upper Lid open top -->
+        <path
+            android:fillColor="#34D399"
+            android:pathData="M32,10 L10,21 L32,32 L54,21 L32,10 Z" />
+        <!-- Center gear details of stock part -->
+        <path
+            android:fillColor="#059669"
+            android:pathData="M32,24 C28,24 28,30 32,30 C36,30 36,24 32,24 Z" />
+    </group>
+</vector>

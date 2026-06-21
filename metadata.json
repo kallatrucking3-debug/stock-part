@@ -1,0 +1,6 @@
+{
+  "name": "StockPart",
+  "description": "Profesional Stock Part Inventory Manager featuring real-time tracking, analytical dashboard, barcode scanning, auto reporting, and secure reset capability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
